@@ -1,0 +1,15 @@
+Hit Stop
+
+Turning everything pure black and white during a hit 
+
+Set all barks on cooldowns, don't play the same pained grunt 4 times in a row
+
+fucking amazing finishers go over the top
+
+just make a fucking massive black hole: [Naruto to boruto ninja storm maximilian dood](https://youtu.be/c4SpSv5f9TU?t=374)
+
+have something new and interesting appear every 1/2 second: [Naruto to boruto ninja storm maximilian dood](https://youtu.be/c4SpSv5f9TU?t=1146)
+
+destroy the background 1: [Naruto to boruto ninja storm maximilian dood](https://youtu.be/c4SpSv5f9TU?t=1823)
+
+destroy the background 2: [Naruto to boruto ninja storm maximilian dood](https://youtu.be/c4SpSv5f9TU?t=1456)
