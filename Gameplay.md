@@ -9,3 +9,5 @@
 [STEALTH](https://github.com/EarthOtherwise/tentativeGame/wiki/Stealth)
 
 [Juice](https://github.com/EarthOtherwise/tentativeGame/wiki/Juice)
+
+[Colony Sim Gameplay](https://github.com/EarthOtherwise/tentativeGame/wiki/Rimworld-Style-Gameplay)
