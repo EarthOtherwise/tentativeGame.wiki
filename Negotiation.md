@@ -1,13 +1,23 @@
 TRADE/REGOTIATION (draw steel)
+
 -if you figure out why the person you're talking too won't give you what you want, you get an advantage
+
 -appealing to a character trait (motivation) gives an advantage
+
 -if you step on something the npc doesn't want to talk about (pitfall), things get harder
+
 -every npc has interest and patience. patience is number of allowed attempts. interest is default outcome if all attempts are used. 0 is "no, and now I'm going to fuck you up because you're so bad at arguing"
+
 --1 is flat no; 2 is no but i'll give you a little somethign; 3 is yes but i'm holding something back; 4 is flat yes; 5 is yes, and i'm going to add something more
+
 --if you fucked up and interest reaches 0 before patience runs out, that's still a fail and negotiation ends
+
 --good arguments make interest go up, but not patience
+
 --patience can be made higher by appealing to their desire to stay: paying them to hear more, negotiating during a feast, etc
+
 --getting caught in a lie makes things harder
+
 - if an npc or faction engages in the fight/flee/freeze and end up freezing, they might try to negotiate
 
 HARD POSITIONAL BARGAINING
