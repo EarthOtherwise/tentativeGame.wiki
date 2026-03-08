@@ -12,4 +12,4 @@
 
 [Colony Sim Gameplay](https://github.com/EarthOtherwise/tentativeGame/wiki/Rimworld-Style-Gameplay)
 
-[Turn Based Tactics Gameplay](https://github.com/EarthOtherwise/tentativeGame/wiki/XCOM,-FF:-Tactics-style-gameplay)
+[Turn Based Tactics Gameplay](https://github.com/EarthOtherwise/tentativeGame/wiki/Gameplay:-Turn-Based-Tactics)
