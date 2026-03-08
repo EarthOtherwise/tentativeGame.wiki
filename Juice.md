@@ -13,3 +13,5 @@ have something new and interesting appear every 1/2 second: [Naruto to boruto ni
 destroy the background 1: [Naruto to boruto ninja storm maximilian dood](https://youtu.be/c4SpSv5f9TU?t=1823)
 
 destroy the background 2: [Naruto to boruto ninja storm maximilian dood](https://youtu.be/c4SpSv5f9TU?t=1456)
+
+have a giant thing that normally moves slowly suddenly move really fast: [Naruto to boruto ninja storm (team battles) maximilian dood](https://youtu.be/NyF86Zqoq0Q?t=943)
