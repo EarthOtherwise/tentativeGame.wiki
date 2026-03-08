@@ -6,3 +6,5 @@
 
 [Menus](https://github.com/EarthOtherwise/tentativeGame/wiki/Menus)
 
+[Entity AI](https://github.com/EarthOtherwise/tentativeGame/wiki/Programming:-Gambits,-OR--letting-the-player-program-the-ally-enemy-AI)
+
