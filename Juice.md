@@ -14,4 +14,8 @@ destroy the background 1: [Naruto to boruto ninja storm maximilian dood](https:/
 
 destroy the background 2: [Naruto to boruto ninja storm maximilian dood](https://youtu.be/c4SpSv5f9TU?t=1456)
 
-have a giant thing that normally moves slowly suddenly move really fast: [Naruto to boruto ninja storm (team battles) maximilian dood](https://youtu.be/NyF86Zqoq0Q?t=943)
+have a giant thing that normally moves slowly suddenly move really fast: [Naruto to boruto ninja storm (team supers) maximilian dood](https://youtu.be/NyF86Zqoq0Q?t=943)
+
+just destroy the whole ass ground [Naruto to boruto ninja storm (team supers) maximilian dood](https://youtu.be/NyF86Zqoq0Q?t=2094)
+
+don't forget characterization in your juice. just because someone's being badass right now doesn't mean they aren't still a goofball if that's their character (subject to the tone of the scene, of course)
