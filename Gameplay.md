@@ -1,9 +1,9 @@
-HEALTH
+[HEALTH](https://github.com/EarthOtherwise/tentativeGame/wiki/Health)
 
-INFORMATION PUZZLE
+[INFORMATION PUZZLE](https://github.com/EarthOtherwise/tentativeGame/wiki/Information-Puzzle)
 
-MOVEMENT
+[MOVEMENT](https://github.com/EarthOtherwise/tentativeGame/wiki/Movement)
 
-NEGOTIATION AND HAGGLING
+[NEGOTIATION AND HAGGLING](https://github.com/EarthOtherwise/tentativeGame/wiki/Negotiation)
 
-STEALTH
+[STEALTH](https://github.com/EarthOtherwise/tentativeGame/wiki/Stealth)
