@@ -7,3 +7,5 @@
 [NEGOTIATION AND HAGGLING](https://github.com/EarthOtherwise/tentativeGame/wiki/Negotiation)
 
 [STEALTH](https://github.com/EarthOtherwise/tentativeGame/wiki/Stealth)
+
+[Juice](https://github.com/EarthOtherwise/tentativeGame/wiki/Juice)
