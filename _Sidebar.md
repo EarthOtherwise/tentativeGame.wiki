@@ -1,4 +1,4 @@
-## [Home}(https://github.com/EarthOtherwise/tentativeGame/wiki)
+## [Home](https://github.com/EarthOtherwise/tentativeGame/wiki)
 
 ** Upper Layer Docs **
 
