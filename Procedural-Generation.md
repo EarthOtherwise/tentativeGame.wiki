@@ -1,14 +1,14 @@
 WORLD GENERATION
 - geology (geological timeframe [millions of years])
--- tectonic plates (creates mountains, fault lines, etc)
--- ocean and land plates (more?)
--- stone deposits
--- errosion (regional rainfall, freezing/thawing) (sand, sandstone, caves)
--- glaciers carving at the rock
--- meteors creating crators and mountains
--- volcanos making islands and high points
--- massive chunks of rocks breaking off from the ground and floating in the air, erroding there, and then falling elsewhere
-->do a bunch of this before adding anything else, but this still happens during anything with geological timeframes
+- - tectonic plates (creates mountains, fault lines, etc)
+- - ocean and land plates (more?)
+- - stone deposits
+- - errosion (regional rainfall, freezing/thawing) (sand, sandstone, caves)
+- - glaciers carving at the rock
+- - meteors creating crators and mountains
+- - volcanos making islands and high points
+- - massive chunks of rocks breaking off from the ground and floating in the air, erroding there, and then falling elsewhere
+- >do a bunch of this before adding anything else, but this still happens during anything with geological timeframes
 - interesting geological features
 - - white sand beaches, especially next to small mountins
 - - tiny islands with very tall mountains that are snow capped - bonus points for aurora
