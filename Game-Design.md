@@ -2,7 +2,7 @@
 
 [Ideas](https://github.com/EarthOtherwise/tentativeGame/wiki/Ideas)
 
-
+[Balance and Imbalance](https://github.com/EarthOtherwise/tentativeGame/wiki/Balance-and-Imbalance)
 
 
 PROJECT SETTINGS
