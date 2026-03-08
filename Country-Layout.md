@@ -1,1 +1,3 @@
-asdf
+countries will start in a province that has a very high amount of something (economy, military might, magic casters) compared to those around it and will grab them starting with the one it can best subsume (economy buys military, military secures food, magic casters secure ley line locations). Then it tries to either build up it's largest thing or its smallest thing by grabbing provinces which can supply that until it bumps into another country or reaches the end of its communication lines.
+
+a country can only control places where it can get its army to in the event of an invasion. 
