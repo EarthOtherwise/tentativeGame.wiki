@@ -52,3 +52,5 @@ WORLD GENERATION
 
 SUPERFLAT WORLD
 - everything below 0 is solid, everything above is air
+
+[Choosing Settlement Locations](https://github.com/EarthOtherwise/tentativeGame/wiki/ProcGen:-Choosing-settlement-locations)
