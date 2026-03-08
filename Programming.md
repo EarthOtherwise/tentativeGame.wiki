@@ -1,1 +1,8 @@
-asdf
+[Folders](https://github.com/EarthOtherwise/tentativeGame/wiki/Folders)
+
+[Ideas](https://github.com/EarthOtherwise/tentativeGame/wiki/Ideas-(programming))
+
+[Information Pages](https://github.com/EarthOtherwise/tentativeGame/wiki/Information-Pages)
+
+[Menus](https://github.com/EarthOtherwise/tentativeGame/wiki/Menus)
+
