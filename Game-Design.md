@@ -1,6 +1,6 @@
 [Tutorials](https://github.com/EarthOtherwise/tentativeGame/wiki/Tutorials)
 
-Ideas
+[Ideas](https://github.com/EarthOtherwise/tentativeGame/wiki/Ideas)
 
 
 
