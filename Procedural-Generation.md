@@ -54,3 +54,11 @@ SUPERFLAT WORLD
 - everything below 0 is solid, everything above is air
 
 [Choosing Settlement Locations](https://github.com/EarthOtherwise/tentativeGame/wiki/ProcGen:-Choosing-settlement-locations)
+
+[City Layout](https://github.com/EarthOtherwise/tentativeGame/wiki/City-layout)
+
+[Province Layout](https://github.com/EarthOtherwise/tentativeGame/wiki/Province-Layout)
+
+[Country Layout](https://github.com/EarthOtherwise/tentativeGame/wiki/Country-Layout)
+
+[Empire Layout](https://github.com/EarthOtherwise/tentativeGame/wiki/Empire-Layout)
