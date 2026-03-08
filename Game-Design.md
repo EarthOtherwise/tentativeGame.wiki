@@ -4,6 +4,7 @@
 
 [Balance and Imbalance](https://github.com/EarthOtherwise/tentativeGame/wiki/Balance-and-Imbalance)
 
+[Turn Based Tactics](https://github.com/EarthOtherwise/tentativeGame/wiki/Design:-Turn-based-Tactics)
 
 PROJECT SETTINGS
 
