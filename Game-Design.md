@@ -1,4 +1,4 @@
-Tutorials
+[Tutorials](https://github.com/EarthOtherwise/tentativeGame/wiki/Tutorials)
 
 Ideas
 
