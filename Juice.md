@@ -1,3 +1,11 @@
+## Definition
+
+juicy things are things that bounce, wobble, squirt, stretch, snap, crackle, pop
+
+Generally, things that would be fun to play with in real life even if they were monochromatic blobs
+
+
+
 Hit Stop
 
 Turning everything pure black and white during a hit 
