@@ -1,0 +1,22 @@
+- > saves folder
+- - > user folders (there will be a gameMaster folder that will contain all the content i create, which will be copied as needed to other user folders)
+- - - * > userData.savedFile (contains settings data, default gamemode, pointer to most recent save file)
+- - - > worlds
+- - - - > WorldName
+- - - - * > WorldName_BaseParameters.saveFile
+- - - - * > regionX (contains the stuff below)
+- - - - * * > entity instances in region (a pointer to the blueprint, then location, rotation, and an update file about what's changed from the blueprint)
+- - - - * * > event instances in the region
+- - - - * * > gamemode instances that are created by those events
+
+- - - > events (blueprints)
+- - - > entities (blueprints)
+- - - > gamemodes (blueprints)
+- - - > music (music the user wants to play during their game)
+- - - > podcasts and audiobooks (stuff the user wants to have playing during downtime but wants to pause during high action)
+- > sounds folder
+- - > background sounds
+- - > background voice lines
+- - > main voice lines
+- - > audio effects
+- - > music
