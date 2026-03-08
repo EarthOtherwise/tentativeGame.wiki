@@ -1,1 +1,1 @@
-asdf
+Provinces will start at a major city centre and then expand along the routes through which it gains the things which made it a city (food, gold/silver/magic, trade routes) until it bumps into another province
