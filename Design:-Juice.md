@@ -36,3 +36,25 @@ fucking slot machines are full of juice. Flashing lights, the ringing of coins d
 
 Overwatch lootbox animations are full of juice. The rumble as they fill up with light. The fact that they fill up with the colour of light that represents the best drops, the flying into the air where you get to flick your eyes toward all the colours before they slam into the 'table' to be revealed
 
+### Tweening/Inbetweening
+
+From [Juice it or lose it by Martin Jonasson and Petri Purho](https://www.youtube.com/watch?v=Fy0aCDmgnxg)
+
+Take a start point and end point. A tweening engine will determine where things should be at any given stage between those two end points.
+
+Consider time during a Dragonball attack.
+
+Time moves fast during the dash, so it appears that Goku arrives instantly. Then time slows as Goku winds up the punch. Then time goes fast again as the punch comes in to show how fast it is. Time stops for a second at the point of impact to sell how hard the hit is. Then time speeds up again as the person is launched away. Time slows back to normal as the enemy gets further away until it's back at normal time.
+
+tweening is an equation that relates to a graph. The graph can depict acceleration, velocity, or position. When things go slightly past their intended destination and then snap back like an elastic, that feels good
+
+When you have lots of little things all doing the same thing, adding tiny random delays to the various pieces really changes how everything looks.
+
+### screenshake
+screenshake can and should be tweened
+
+### particles
+particles coming off hits looks good
+
+### wobble
+things wobbling right after hits looks good
