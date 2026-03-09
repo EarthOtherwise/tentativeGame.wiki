@@ -1,0 +1,2 @@
+### Double bosses
+double bosses should be a single entity that controls two entities (the bosses) and coordinates them. This entity's AI would stipulate that certain moves can only be used in certain situations, and have both bosses tied to a cooldown between them so that they aren't acting with weird timings relative to each other
