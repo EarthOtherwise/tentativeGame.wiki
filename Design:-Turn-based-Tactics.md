@@ -15,3 +15,5 @@ The turn economy is very important to these sorts of games. Making characters sk
 It might be that ongoing speed, slow, and stun effects are too much, perhaps stick to stuff that only lasts a single turn.
 
 Child of Light has a wait phase and a cast phase (as well as a choose phase where time is paused). If you're hit in the cast phase then you get put back to the wait phase, this means that if you time things properly then you can stunlock enemies. Perhaps have a way to do this, and maybe have tools that let you more precicely time when thigns are going to happen
+
+since turn based fights are about strategic planning, similar fights get boring quickly, while real time fights can still feel fun because you're creating muscle memory
