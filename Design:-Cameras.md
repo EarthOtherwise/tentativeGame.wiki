@@ -1,10 +1,14 @@
 # All Cameras
 
+Many Ideas taken from [50 game camera mistakes on GDC](https://www.youtube.com/watch?v=C7307qRmlMI)
+
 FOV settings
 
 # Third person fixed Camera
 
 You have to make sure that the player can see the avatar no matter what
+
+The third person fixed camera can be fixed relative to the player, so it could make it so it's always looking at the world at a 45 degree angle
 
 # Third person following Camera
 
