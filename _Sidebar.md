@@ -25,3 +25,14 @@ This is where the subpages go
 </details>
 
 # Ordered By System
+
+<details>
+<summary>Architect Gamemode</summary>
+
+[Design]()
+
+[Gameplay]()
+
+[Programming]()
+
+</details>
