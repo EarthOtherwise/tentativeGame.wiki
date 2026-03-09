@@ -22,6 +22,8 @@
 
 </details>
 
+***
+
 [Gameplay](https://github.com/EarthOtherwise/tentativeGame/wiki/Gameplay)
 <details>
 <summary>Gameplay Subpages</summary>
@@ -29,6 +31,8 @@
 This is where the subpages go
 
 </details>
+
+***
 
 [Programming](https://github.com/EarthOtherwise/tentativeGame/wiki/Programming)
 <details>
