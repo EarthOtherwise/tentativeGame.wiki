@@ -28,15 +28,15 @@
 <details>
 <summary>Gameplay Subpages</summary>
 
-[HEALTH](https://github.com/EarthOtherwise/tentativeGame/wiki/Health)
+[Health](https://github.com/EarthOtherwise/tentativeGame/wiki/Health)
 
-[INFORMATION PUZZLE](https://github.com/EarthOtherwise/tentativeGame/wiki/Information-Puzzle)
+[Information Puzzle](https://github.com/EarthOtherwise/tentativeGame/wiki/Information-Puzzle)
 
-[MOVEMENT](https://github.com/EarthOtherwise/tentativeGame/wiki/Movement)
+[Movement](https://github.com/EarthOtherwise/tentativeGame/wiki/Movement)
 
-[NEGOTIATION AND HAGGLING](https://github.com/EarthOtherwise/tentativeGame/wiki/Negotiation)
+[Negotiation](https://github.com/EarthOtherwise/tentativeGame/wiki/Negotiation)
 
-[STEALTH](https://github.com/EarthOtherwise/tentativeGame/wiki/Stealth)
+[Stealth](https://github.com/EarthOtherwise/tentativeGame/wiki/Stealth)
 
 [Juice](https://github.com/EarthOtherwise/tentativeGame/wiki/Juice)
 
@@ -64,8 +64,6 @@
 
 [Turn Based Tactics](https://github.com/EarthOtherwise/tentativeGame/wiki/Programming:-Turn-Based-Tactics)
 
-[Bosses](https://github.com/EarthOtherwise/tentativeGame/wiki/Programming:-Bosses)
-
 </details>
 
 # Ordered By System
@@ -73,22 +71,10 @@
 <details>
 <summary>Architect Gamemode</summary>
 
-[Design](https://github.com/EarthOtherwise/tentativeGame/wiki/Design:-The-Architect-Gamemode)
+[Design: Architect Gamemode](https://github.com/EarthOtherwise/tentativeGame/wiki/Design:-The-Architect-Gamemode)
 
-[Gameplay](https://github.com/EarthOtherwise/tentativeGame/wiki/Gameplay:-The-Architect-Gamemode)
+[Gameplay: Architect Gamemode](https://github.com/EarthOtherwise/tentativeGame/wiki/Gameplay:-The-Architect-Gamemode)
 
-[Programming](https://github.com/EarthOtherwise/tentativeGame/wiki/Programming:-The-Architect-Gamemode)
-
-</details>
-
-# Subsystems That Are Used By Multiple Systems
-<details>
-<summary>System List</summary>
-
-[Design]()
-
-[Gameplay]()
-
-[Programming]()
+[Programming: Architect Gamemode](https://github.com/EarthOtherwise/tentativeGame/wiki/Programming:-The-Architect-Gamemode)
 
 </details>
