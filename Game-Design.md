@@ -8,6 +8,8 @@
 
 [Bosses](https://github.com/EarthOtherwise/tentativeGame/wiki/Design:-Bosses)
 
+[Juice](https://github.com/EarthOtherwise/tentativeGame/wiki/Design:-Juice)
+
 PROJECT SETTINGS
 
 create and use a custom icon for the game's .exe file: Project settings->application->config-?default Icon
