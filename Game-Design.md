@@ -463,6 +463,12 @@ architect mode
 
 - 'magic' can also be done via a contract with magical creatures. These are just regular contracts though, not magically enforced contracts, so you're just paying magical creatures to do shit for you
 
+- why do harry potter wizards use brooms? old pagan fertility rituals. Perhaps it can be changed out with a staff? Then disguised as a broom?
+
+- on harry potter wizards living in their trunks: nope. A trunk can be bigger on the inside, but it doesn't want to be lived in, so once it's big enough to be an apartment, it really doesn't want that, because it's a trunk, so it'll destroy anything that makes living inside it easier and will get pissed off if you try
+
+- harry potter tents work as seen though, but the fabric makes it so that you can't make crazy shit inside, but you could live out of one.
+
 
 
 
