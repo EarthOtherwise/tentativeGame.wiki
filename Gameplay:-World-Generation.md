@@ -1,1 +1,1 @@
-[Implementation](https://github.com/EarthOtherwise/tentativeGame/wiki/Programming:-World-Generation)
+[Pseudocode](https://github.com/EarthOtherwise/tentativeGame/wiki/Programming:-World-Generation)
