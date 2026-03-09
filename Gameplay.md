@@ -1,12 +1,12 @@
-[HEALTH](https://github.com/EarthOtherwise/tentativeGame/wiki/Health)
+[Health](https://github.com/EarthOtherwise/tentativeGame/wiki/Health)
 
-[INFORMATION PUZZLE](https://github.com/EarthOtherwise/tentativeGame/wiki/Information-Puzzle)
+[Information Puzzle](https://github.com/EarthOtherwise/tentativeGame/wiki/Information-Puzzle)
 
-[MOVEMENT](https://github.com/EarthOtherwise/tentativeGame/wiki/Movement)
+[Movement](https://github.com/EarthOtherwise/tentativeGame/wiki/Movement)
 
-[NEGOTIATION AND HAGGLING](https://github.com/EarthOtherwise/tentativeGame/wiki/Negotiation)
+[Negotiation](https://github.com/EarthOtherwise/tentativeGame/wiki/Negotiation)
 
-[STEALTH](https://github.com/EarthOtherwise/tentativeGame/wiki/Stealth)
+[Stealth](https://github.com/EarthOtherwise/tentativeGame/wiki/Stealth)
 
 [Juice](https://github.com/EarthOtherwise/tentativeGame/wiki/Juice)
 
