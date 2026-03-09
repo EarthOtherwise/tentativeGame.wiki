@@ -17,3 +17,7 @@ It might be that ongoing speed, slow, and stun effects are too much, perhaps sti
 Child of Light has a wait phase and a cast phase (as well as a choose phase where time is paused). If you're hit in the cast phase then you get put back to the wait phase, this means that if you time things properly then you can stunlock enemies. Perhaps have a way to do this, and maybe have tools that let you more precicely time when thigns are going to happen
 
 since turn based fights are about strategic planning, similar fights get boring quickly, while real time fights can still feel fun because you're creating muscle memory
+
+Support Levels in Fire Emblem give a reason to do random encounters, because characters that fight near each other level up their connection, and you can attach stories to these connections. This also gives you a reason to not always perform the move that's most optimal for doing the most damage
+
+There should be ways of defeating enemies without just killing them. Maybe scaring them, charming them into fighting for you, bribing them to go away, etc. These should still count as winning and get all the rewards for winning.
