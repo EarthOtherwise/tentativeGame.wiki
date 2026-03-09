@@ -6,7 +6,19 @@
 <details>
 <summary>Design Subpages</summary>
 
-This is where the subpages go
+[Tutorials](https://github.com/EarthOtherwise/tentativeGame/wiki/Tutorials)
+
+[Ideas](https://github.com/EarthOtherwise/tentativeGame/wiki/Ideas)
+
+[Balance and Imbalance](https://github.com/EarthOtherwise/tentativeGame/wiki/Balance-and-Imbalance)
+
+[Turn Based Tactics](https://github.com/EarthOtherwise/tentativeGame/wiki/Design:-Turn-based-Tactics)
+
+[Bosses](https://github.com/EarthOtherwise/tentativeGame/wiki/Design:-Bosses)
+
+[Juice](https://github.com/EarthOtherwise/tentativeGame/wiki/Design:-Juice)
+
+[World Generation](https://github.com/EarthOtherwise/tentativeGame/wiki/Design:-World-Generation)
 
 </details>
 
