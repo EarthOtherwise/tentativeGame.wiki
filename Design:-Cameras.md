@@ -27,6 +27,8 @@ Cameras can be more or less dynamic. Dynamic cameras will move on their own whil
 
 X and Y camera offsets can consistently frame the player from a different angle
 
+don't let things get in front of the camera
+
 # First person camera
 
 Fixed point tilt (so you look down straight into your torso) or arm tilt (so the camera tilts on a little neck so they can look down the front of their shirt
