@@ -8,7 +8,7 @@ FOV settings
 
 You have to make sure that the player can see the avatar no matter what
 
-The third person fixed camera can be fixed relative to the player, so it could make it so it's always looking at the world at a 45 degree angle
+The third person fixed camera can be fixed relative to the player, so it could make it so it's always looking at the world at a 45 degree angle. You can effectively put the camera on a track and then go to a spot near the player to keep track of them
 
 # Third person following Camera
 
@@ -22,6 +22,8 @@ How quickly the camera locks onto where it should be looking, like letting a cha
 Maybe it can see through walls a little bit
 
 Can be used to peak around corners or over ledges without putting the character in danger
+
+Cameras can be more or less dynamic. Dynamic cameras will move on their own while static cameras will only be moved by the player deliberately
 
 # First person camera
 
