@@ -25,6 +25,8 @@ Can be used to peak around corners or over ledges without putting the character 
 
 Cameras can be more or less dynamic. Dynamic cameras will move on their own while static cameras will only be moved by the player deliberately
 
+X and Y camera offsets can consistently frame the player from a different angle
+
 # First person camera
 
 Fixed point tilt (so you look down straight into your torso) or arm tilt (so the camera tilts on a little neck so they can look down the front of their shirt
