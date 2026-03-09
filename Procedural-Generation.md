@@ -28,6 +28,8 @@ WORLD GENERATION
 - - river/lake pouring into a crevass (victoria falls in zambia/zimbabwe
 - - lots of individual waterfalls falling down a cliff and into a valley that turns into a river (iguazu and igacu nationa parks, argentina and brazil)
 - - salt flats that turn into a massive mirror (salar de uyuni in bolivia)
+- - the pit from [Made In Abyss](https://www.reddit.com/r/MadeInAbyss/comments/70ftf3/made_a_colored_version_of_the_full_map_shown_in/)
+- - the weird layers of skin from [Mystery Flesh Pit National Park](https://en.wikipedia.org/wiki/Mystery_Flesh_Pit_National_Park)
 
 
 
@@ -49,6 +51,9 @@ WORLD GENERATION
 - combat power based on local resources
 - attacked or attack local monsters
 
+
+### cyberology
+- giant machines create a machine world like in [Blame](https://en.wikipedia.org/wiki/Blame!)
 
 SUPERFLAT WORLD
 - everything below 0 is solid, everything above is air
