@@ -31,11 +31,11 @@ This is where the subpages go
 <details>
 <summary>Architect Gamemode</summary>
 
-[Design]()
+[Design](https://github.com/EarthOtherwise/tentativeGame/wiki/Design:-The-Architect-Gamemode)
 
-[Gameplay]()
+[Gameplay](https://github.com/EarthOtherwise/tentativeGame/wiki/Gameplay:-The-Architect-Gamemode)
 
-[Programming]()
+[Programming](https://github.com/EarthOtherwise/tentativeGame/wiki/Programming:-The-Architect-Gamemode)
 
 </details>
 
