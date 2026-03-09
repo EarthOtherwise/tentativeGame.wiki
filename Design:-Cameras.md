@@ -23,7 +23,7 @@ Maybe it can see through walls a little bit
 
 Can be used to peak around corners or over ledges without putting the character in danger
 
-Cameras can be more or less dynamic. Dynamic cameras will move on their own while static cameras will only be moved by the player deliberately
+Cameras can be more or less dynamic. Dynamic cameras will move on their own while static cameras will only be moved by the player deliberately. The [Super Mario 3D World](https://youtu.be/fXEprNyYzdY?t=4210) camera is fairly static.
 
 X and Y camera offsets can consistently frame the player from a different angle
 
