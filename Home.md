@@ -14,4 +14,4 @@ Things work like this:
 
 ↓
 
-Code: The actual code that the programming is designin
+[Code](https://github.com/EarthOtherwise/tentativeGame): The actual code that the programming is designin
