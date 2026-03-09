@@ -12,7 +12,7 @@
 
 [World Generation](https://github.com/EarthOtherwise/tentativeGame/wiki/Design:-World-Generation)
 
-PROJECT SETTINGS
+# PROJECT SETTINGS
 
 create and use a custom icon for the game's .exe file: Project settings->application->config-?default Icon
 
@@ -54,7 +54,7 @@ architect mode
 
 
 
-CAMERA STATE MACHINE
+# CAMERA STATE MACHINE
 
 - third person state, looking at the character's head
 
@@ -74,7 +74,7 @@ CAMERA STATE MACHINE
 
 
 
-CLEANING AND RENOVATING A LOCATION/OBJECT GAMEMODE
+# CLEANING AND RENOVATING A LOCATION/OBJECT GAMEMODE
 
 -buy, get given, do an archeology, dig in the trach, find a cabin in the woods, find an underground lair
 
@@ -101,7 +101,7 @@ CLEANING AND RENOVATING A LOCATION/OBJECT GAMEMODE
 
 
 
-TECHNOLOGY AND DEVICES
+# TECHNOLOGY AND DEVICES
 
 -keep as much physically linear as you can
 
@@ -126,7 +126,7 @@ TECHNOLOGY AND DEVICES
 
 
 
-HACKING GAMEMODE
+# HACKING GAMEMODE
 
 - traversal via nodes
 
@@ -149,7 +149,7 @@ HACKING GAMEMODE
 
 
 
-PIRATE GAMEMODE
+# PIRATE GAMEMODE
 
 -go around raiding banks, other pirates, ancient ruins, merchant ships, etc.
 
@@ -171,7 +171,7 @@ PIRATE GAMEMODE
 
 
 
-WEATHER
+# WEATHER
 
 -rain/thunderstorm
 
@@ -193,7 +193,7 @@ WEATHER
 
 
 
-DAY/NIGHT
+# DAY/NIGHT
 
 -based on the idea that nothign can fully rotate, so the planet is just flipping back and forth
 
@@ -217,7 +217,7 @@ DAY/NIGHT
 
 
 
-SEASONS
+# SEASONS
 
 -based on how much light the area gets
 
@@ -245,7 +245,7 @@ SEASONS
 
 
 
-GOD MODE
+# GOD MODE
 
 - build landscapes
 
@@ -281,7 +281,7 @@ GOD MODE
 
 
 
-RESOURCE GATHERING (this feeds resources into the architect mode)
+# RESOURCE GATHERING (this feeds resources into the architect mode)
 
 -make cutting down trees interesting (rhythm game?)
 
@@ -321,7 +321,7 @@ RESOURCE GATHERING (this feeds resources into the architect mode)
 
 
 
-TYPES OF AI
+# TYPES OF AI
 
 -entities can be made up of a single unit, or multiple other entities
 
@@ -348,7 +348,7 @@ TYPES OF AI
 
 
 
-TRADE/REGOTIATION (draw steel)
+# TRADE/REGOTIATION (draw steel)
 
 -if you figure out why the person you're talking too won't give you what you want, you get an advantage
 
@@ -371,7 +371,7 @@ TRADE/REGOTIATION (draw steel)
 
 
 
-NEMESIS(shadow of mordor/war)
+# NEMESIS(shadow of mordor/war)
 
 -defeated enemies have a chance to come back stronger
 
@@ -384,7 +384,7 @@ NEMESIS(shadow of mordor/war)
 
 
 
-REPUTATION(should have been in cyberpunk2077)
+# REPUTATION(should have been in cyberpunk2077)
 
 -there are organizations like police, fire fighters, government, gangs, clubs, etc
 
@@ -401,7 +401,7 @@ REPUTATION(should have been in cyberpunk2077)
 
 
 
-DISGUISE/CLOTHING SYSTEM (hitman)
+# DISGUISE/CLOTHING SYSTEM (hitman)
 
 -restricted areas have a dress code (not just high security areas, but night clubs and gang hideouts)
 
@@ -417,7 +417,7 @@ DISGUISE/CLOTHING SYSTEM (hitman)
 
 
 
-MAGIC
+# MAGIC
 
 - magic is alive, this means that magic can change and have unexpected effects
 
@@ -468,7 +468,7 @@ MAGIC
 
 
 
-MAGIC ITEMS AS THINGS YOU GIVE THE PLAYER
+# MAGIC ITEMS AS THINGS YOU GIVE THE PLAYER
 
 - trophys - things that have simple gameplay increasing effects but don't change how they play, like a +1 sword. make these a trophy that they win for going on a quest. tell them about this before they go on the quest so that it's a thing they're working for
 
@@ -484,7 +484,7 @@ MAGIC ITEMS AS THINGS YOU GIVE THE PLAYER
 
 
 
-MORAL DILEMAS
+# MORAL DILEMAS
 
 - don't make them easy by making one correct
 
@@ -501,7 +501,7 @@ MORAL DILEMAS
 
 
 
-HUNTING/TRACKING (red dead redemption 2)
+# HUNTING/TRACKING (red dead redemption 2)
 
 -you can choose to 'hunt' any animal you've already seen or be informed of
 
@@ -521,7 +521,7 @@ HUNTING/TRACKING (red dead redemption 2)
 
 
 
-OPEN WORLD
+# OPEN WORLD
 
 - use landmarks, sightlines, to direct the player toward points of interest
 
@@ -544,7 +544,7 @@ OPEN WORLD
 
 
 
-CULTURE
+# CULTURE
 
 - wizards that talk about magic like programmers talk about code. They have absolutely no faith in it and they're always complaining about other wizards using non-standard spells, improper protections, etc.
 
@@ -557,7 +557,7 @@ CULTURE
 
 
 
-GAME YOU SHOULD BE ABLE TO RECREATE INSIDE THE GAME - things you would need to do it
+# GAME YOU SHOULD BE ABLE TO RECREATE INSIDE THE GAME - things you would need to do it
 
 - golf - take turns, create golf courses, smallest score wins, specify that to succeed at the current level you have to get X object into Y location, specify that object X and only be interacted with in way Z
 
