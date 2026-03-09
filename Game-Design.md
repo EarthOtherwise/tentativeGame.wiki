@@ -6,6 +6,8 @@
 
 [Turn Based Tactics](https://github.com/EarthOtherwise/tentativeGame/wiki/Design:-Turn-based-Tactics)
 
+[Bosses](https://github.com/EarthOtherwise/tentativeGame/wiki/Design:-Bosses)
+
 PROJECT SETTINGS
 
 create and use a custom icon for the game's .exe file: Project settings->application->config-?default Icon
