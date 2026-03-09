@@ -9,5 +9,3 @@
 [Entity AI](https://github.com/EarthOtherwise/tentativeGame/wiki/Programming:-Gambits,-OR--letting-the-player-program-the-ally-enemy-AI)
 
 [Turn Based Tactics](https://github.com/EarthOtherwise/tentativeGame/wiki/Programming:-Turn-Based-Tactics)
-
-[Bosses](https://github.com/EarthOtherwise/tentativeGame/wiki/Programming:-Bosses)
