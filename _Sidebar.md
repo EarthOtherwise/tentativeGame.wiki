@@ -7,5 +7,3 @@
 [Gameplay](https://github.com/EarthOtherwise/tentativeGame/wiki/Gameplay)
 
 [Programming](https://github.com/EarthOtherwise/tentativeGame/wiki/Programming)
-
-[Procedural Generation](https://github.com/EarthOtherwise/tentativeGame/wiki/Procedural-Generation)
