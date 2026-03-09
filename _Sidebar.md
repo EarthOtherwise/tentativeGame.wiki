@@ -28,7 +28,21 @@
 <details>
 <summary>Gameplay Subpages</summary>
 
-This is where the subpages go
+[HEALTH](https://github.com/EarthOtherwise/tentativeGame/wiki/Health)
+
+[INFORMATION PUZZLE](https://github.com/EarthOtherwise/tentativeGame/wiki/Information-Puzzle)
+
+[MOVEMENT](https://github.com/EarthOtherwise/tentativeGame/wiki/Movement)
+
+[NEGOTIATION AND HAGGLING](https://github.com/EarthOtherwise/tentativeGame/wiki/Negotiation)
+
+[STEALTH](https://github.com/EarthOtherwise/tentativeGame/wiki/Stealth)
+
+[Juice](https://github.com/EarthOtherwise/tentativeGame/wiki/Juice)
+
+[Colony Sim Gameplay](https://github.com/EarthOtherwise/tentativeGame/wiki/Rimworld-Style-Gameplay)
+
+[Turn Based Tactics Gameplay](https://github.com/EarthOtherwise/tentativeGame/wiki/Gameplay:-Turn-Based-Tactics)
 
 </details>
 
@@ -38,7 +52,19 @@ This is where the subpages go
 <details>
 <summary>Programming Subpages</summary>
 
-This is where the subpages go
+[Folders](https://github.com/EarthOtherwise/tentativeGame/wiki/Folders)
+
+[Ideas](https://github.com/EarthOtherwise/tentativeGame/wiki/Ideas-(programming))
+
+[Information Pages](https://github.com/EarthOtherwise/tentativeGame/wiki/Information-Pages)
+
+[Menus](https://github.com/EarthOtherwise/tentativeGame/wiki/Menus)
+
+[Entity AI](https://github.com/EarthOtherwise/tentativeGame/wiki/Programming:-Gambits,-OR--letting-the-player-program-the-ally-enemy-AI)
+
+[Turn Based Tactics](https://github.com/EarthOtherwise/tentativeGame/wiki/Programming:-Turn-Based-Tactics)
+
+[Bosses](https://github.com/EarthOtherwise/tentativeGame/wiki/Programming:-Bosses)
 
 </details>
 
