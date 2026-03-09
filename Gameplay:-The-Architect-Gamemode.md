@@ -1,0 +1,1 @@
+[Code Architecture](https://github.com/EarthOtherwise/tentativeGame/wiki/Programming:-The-Architect-Gamemode)
