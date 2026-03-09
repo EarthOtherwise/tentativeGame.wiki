@@ -1,3 +1,5 @@
+[Implementation in real terms](https://github.com/EarthOtherwise/tentativeGame/wiki/Gameplay:-World-Generation)
+
 WORLD GENERATION
 - geology (geological timeframe [millions of years])
 - - tectonic plates (creates mountains, fault lines, etc)
