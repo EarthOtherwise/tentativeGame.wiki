@@ -1,1 +1,1 @@
-asdf
+Gameplay Specifics [Here](https://github.com/EarthOtherwise/tentativeGame/wiki/Gameplay:-Colony-Sim-Mode)
