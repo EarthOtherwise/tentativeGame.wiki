@@ -29,6 +29,8 @@ X and Y camera offsets can consistently frame the player from a different angle
 
 don't let things get in front of the camera
 
+Narrow columns don't need to have a zoom in, since they'll be out of the way almost immediatly
+
 # First person camera
 
 Fixed point tilt (so you look down straight into your torso) or arm tilt (so the camera tilts on a little neck so they can look down the front of their shirt
