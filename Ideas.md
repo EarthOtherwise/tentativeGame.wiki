@@ -2,7 +2,7 @@ Design ideas
 
 
 
-SNOWBALLING AND VICTORY
+# SNOWBALLING AND VICTORY
 - snowballing is rewarding victory so the next victory is more assured
 - i believe that, like puzzles, the amount of time between knowing you've won and actually winning should be minimal
 - reward someone who does really well with awards that don't make gameplay easier
@@ -14,7 +14,7 @@ SNOWBALLING AND VICTORY
 
 
 
-CONSEQUENCE SCOPE
+# CONSEQUENCE SCOPE
 - how long will this consequence last? 1 battle, 1 in game day?, 1 in game year? a run?
 - the longer a negative consequence lasts the more people will try to avoid it (damage that isn't healed < debuffs)
 - the longer a positive consequence lasts the more people will try to get it (artifacts > powers > buffs)
@@ -29,7 +29,7 @@ CONSEQUENCE SCOPE
 
 
 
-CHOICES
+# CHOICES
 - a lot of the time in games we never get to figure out if the choices we made were the best ones
 - in xcom you get the choice between two abilities and people will gravitate toward one rather than the other and then never know if the other one was good
 - rather than just offering the choice between two abilities and explaining what they can do, try explaining in what situation those abilities would be useful and what synergies those abilities have
@@ -44,7 +44,7 @@ CHOICES
 
 
 
-RATINGS
+# RATINGS
 - before a combat starts, the game will rate how hard they thing a fight/puzzle/race/etc. is
 - after the activity, there's a prompt to rate the activity. in the format of
 -> I thought this was [Super Easy/Easy/Ok/Hard/Really Hard] and [I liked it/I understand why/I didn't like it] and I wish [It was easier/It was Harder/for nothing to change]
@@ -55,7 +55,7 @@ RATINGS
 
 
 
-DYING A LOT
+# DYING A LOT
 - if a player is dying a lot, measure that against an expected value for fun
 - once it's past the threshold, have the game say 'hey, man, this boss isn't supposed to be this hard, do you want me to turn down the difficulty?'
 - [yes, turn down the overall game difficulty/yes, turn down the difficulty for this boss only/no, i like the challenge/no, I've got this, just a few more tries/no, I'm not a whimp!]
@@ -72,7 +72,7 @@ DYING A LOT
 
 
 
-WHAT MAKES A GOOD DEATH?
+# WHAT MAKES A GOOD DEATH?
 - the player thinks it's funny
 - they shouldn't be frustrated
 - they shouldn't not care
@@ -93,7 +93,7 @@ WHAT MAKES A GOOD DEATH?
 
 
 
-CHOICE ARCITECTURE
+# CHOICE ARCITECTURE
 - you're technically free to choose
 - but the context and the order the choices are put in influence your choice
 - grouping options into catagories so that a person associates the choice with that kind of thing, like "nice" choices and "evil" choices
@@ -109,7 +109,7 @@ CHOICE ARCITECTURE
 
 
 
-UNIMPORTANT/SIDE QUESTS
+# UNIMPORTANT/SIDE QUESTS
 - make the player care about the npc
 -- maybe the npc gives us something LONG before they ask anything of us
 - give the npc an arc
@@ -128,7 +128,7 @@ UNIMPORTANT/SIDE QUESTS
 
 
 
-PROCEDURAL GENERATION
+# PROCEDURAL GENERATION
 - if you're generating level 1 over and over again, you have to do this in a way where the player feels like they're going into an actually differnt challenge each time
 - if you fight two different enemies the same way then changing them out means nothing
 - if you follow the same simple rules to get to the end each time (like always go right and down) then that'll get boring eventually
@@ -139,7 +139,7 @@ PROCEDURAL GENERATION
 
 
 
-READ PERFORMANCE VARIANCE
+# READ PERFORMANCE VARIANCE
 - track thigns like reaction time, input delay, noticing things?, puzzle reaction time
 
 
@@ -147,7 +147,7 @@ READ PERFORMANCE VARIANCE
 
 
 
-PLAYING TOO SAFE
+# PLAYING TOO SAFE
 - if you're winning constantly and beating everything and playing things really safe
 - the game will be like "hey, you're playing this really safe, but things are more fun when you get challenged. 
 
@@ -157,7 +157,7 @@ PLAYING TOO SAFE
 
 
 
-LEVELS OF SUCCESS AND FAILURE
+# LEVELS OF SUCCESS AND FAILURE
 - games like sniper elite break failure down into levels [spotted/alerted/firing off a shot/alerting everyone else/callin in reenforcements]
 - this way the player always feels like they're close to failing or close to succeeding if only they do one thing right/wrong
 
@@ -169,7 +169,7 @@ LEVELS OF SUCCESS AND FAILURE
 
 
 
-GO TOO FAR
+# GO TOO FAR
 - when dealing with something controlled by a number, such as health, damage, sensors range, etc.
 - keep increasing it by leaps and bounds until you know for sure it's too big, then scale it back
 - if something is overpowered, you need to nerf it into the ground, then come back a little bit from that
