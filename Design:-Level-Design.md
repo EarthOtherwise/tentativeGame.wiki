@@ -1,0 +1,1 @@
+These are design ideas and rules that need to be remembered when making levels and should be communicated to the player during the [Architect Gamemode](https://github.com/EarthOtherwise/tentativeGame/wiki/Design:-The-Architect-Gamemode)
