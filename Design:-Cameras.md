@@ -55,6 +55,20 @@ If the player has just moved the camera, turn off or minimize how much the camer
 
 After the camera AI has moved the camera in response to a stimulus, do not allow that same stimulus to move the camera again (for a bit, maybe, like, 2 mins or something)
 
+if you let the character walk around while letting the camera elastic band toward them slowly to smooth out the camera, make sure that he character can't run off screen no matter how fast they move.
+
+people get motion sickness if the camera moves too fast. you can mitigate this by increasing field of view or by pulling the camera back
+
+have a setting for maximum zoom speed to alleviate some motion sickness
+
+a setting to turn off camera bob when moving
+
+The camera should not abruptly start and stop moving when a character jumps. make that shit smooth, maybe using some tweening to make it juicy.
+
+If you're going to do a very fast camera movement (like going from showing someone entering a room to behind their head) then it might be better just to cut. Try setting a maximum rotation speed, velocity, acceleration, etc. for the camera. Then a maximum time for movement. If that maximum time is exceeded, then just cut.
+
+as you approach the limit of how far you can look up/down, slow the camera down, don't just stop them. This way it's not abrupt.
+
 # First person camera
 
 Fixed point tilt (so you look down straight into your torso) or arm tilt (so the camera tilts on a little neck so they can look down the front of their shirt
