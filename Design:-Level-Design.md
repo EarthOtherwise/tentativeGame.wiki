@@ -30,7 +30,7 @@ Two ways to create nonlinear levels
 ## Basics
 
 1. Not too big. The map must be small enough for the player to explore all or most of it in a single run.
-2. Not too small. The map must be big enough that the player has at least a certain amount of playtime in it. We know 1 minute is too little, figure out the sweet spot (perhaps use the 'go to far then pull back method' mentioned in the Go To Far section of [Design Ideas](https://github.com/EarthOtherwise/tentativeGame/wiki/Ideas)
+2. Not too small. The map must be big enough that the player has at least a certain amount of playtime in it. We know 1 minute is too little, figure out the sweet spot (perhaps use the 'go to far then pull back method' mentioned in the [Go To Far](https://github.com/EarthOtherwise/tentativeGame/wiki/Ideas#go-too-far)
 3. It should be easy to understand the level. Use real world examples to make learning levels easier or perhaps a smaller level where they only have to interact with one portion of the level to teach it.
 4. The start and exit don't matter that much due to how open and nonlinear the levels are.
 5. Place down important strategic nodes. Safe spaces, targets, power ups (gear, weapons). Place these in such a way that you have to interact with the level design and entity design in order to do things
