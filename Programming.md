@@ -20,3 +20,45 @@ the remote scene tree has a list of everything in your game. if you pick somethi
 
 project->open user data folder
 this is where things like save files are placed
+
+
+### a trick to have good names for enums in C++
+
+In C++, No semicolons!
+crate names.h
+
+REGISTER_ENUM(nameOfEnum1)
+REGISTER_ENUM(nameOfEnum2)
+etc.
+
+#define REGISTER_ENUM(x) x,
+typedef enum
+{
+          #include "names.h"
+          nameOfEnumNull
+} enumName;
+#undef REGISTER_ENUM
+
+@define REGISTER_ENUM(x) #x,
+static const char* MsgNameText[] = 
+{
+     #include "names.h"
+     "Invalid"
+};
+#undef REGISTER_ENUM
+
+
+this is essentially a macro that creates an enumeration and a list of strings to go along with it so that you can have good names for enums for debugging.
+
+
+data should be stored as key value pairs. That way if you're looking for a piece of data you can just look for the key (such as the word "playerLocation" instead of having to memorize exactly wehre it is in an array
+
+the values can be anything (bool, float, objects, integers). All the data types that you want to put in the library have to inherit from the parent data class.
+
+class AIDataElementBase
+{
+public:
+     virtual const AIString& GetDataType() cosnt = 0;//checks to see if the data type is the expected data type
+
+     virtual bool GetAsBool() const = 0;//sometimes you don't care what piece of data is there, you just want to know if something exists in this space
+};
