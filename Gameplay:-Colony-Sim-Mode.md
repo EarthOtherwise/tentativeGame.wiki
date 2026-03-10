@@ -1,3 +1,7 @@
+This mode is similar to games like Dwarf Fortress or Rimworld
+
+Programming Overview [Here](https://github.com/EarthOtherwise/tentativeGame/wiki/Programming:-Colony-Sim-Mode)
+
 Procedurally generated world
 
 Choosing a faction
