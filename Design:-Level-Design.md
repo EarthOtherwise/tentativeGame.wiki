@@ -10,3 +10,5 @@ Ideally, the central space is either a path for people to use or an activity tha
 Simple interlocking rectangles create a feeling of hominess and cleanliness while bumpy, greebled architecture creates a dissonance.
 
 Think about how much weight youwant to convey. are things chunky and connected solidly? are they airy, light, and thin? Warm? Cold? Do they evoke feelings of an element?
+
+Use things hanging from thin cords and flags to create a feeling of floating and airiness
