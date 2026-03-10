@@ -45,6 +45,8 @@ If a camera cuts then you should have a recognizable landmark in the shot you cu
 
 do not violate the 180 degree rule when cutting a camera, this counts for going through stuff and also for transitioning from cutscene to gameplay. If the character is on the left, the character should still be on the left after you cut, not on the right
 
+when approaching a cliff, the camera should automatically start looking down the cliff. Or up the cliff if it's up.
+
 # First person camera
 
 Fixed point tilt (so you look down straight into your torso) or arm tilt (so the camera tilts on a little neck so they can look down the front of their shirt
