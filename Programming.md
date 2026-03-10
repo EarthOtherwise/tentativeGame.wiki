@@ -27,25 +27,40 @@ this is where things like save files are placed
 In C++, No semicolons!
 crate names.h
 
-REGISTER_ENUM(nameOfEnum1)
-REGISTER_ENUM(nameOfEnum2)
+
+> REGISTER_ENUM(nameOfEnum1)
+
+> REGISTER_ENUM(nameOfEnum2)
+
 etc.
 
-#define REGISTER_ENUM(x) x,
-typedef enum
-{
-          #include "names.h"
-          nameOfEnumNull
-} enumName;
-#undef REGISTER_ENUM
+> #define REGISTER_ENUM(x) x,
 
-@define REGISTER_ENUM(x) #x,
-static const char* MsgNameText[] = 
-{
-     #include "names.h"
-     "Invalid"
-};
-#undef REGISTER_ENUM
+> typedef enum
+
+> {
+
+>           #include "names.h"
+
+>           nameOfEnumNull
+
+> } enumName;
+
+> #undef REGISTER_ENUM
+
+> #define REGISTER_ENUM(x) #x,
+
+> static const char* MsgNameText[] = 
+
+> {
+
+>      #include "names.h"
+
+>      "Invalid"
+
+> };
+
+> #undef REGISTER_ENUM
 
 
 this is essentially a macro that creates an enumeration and a list of strings to go along with it so that you can have good names for enums for debugging.
@@ -55,10 +70,94 @@ data should be stored as key value pairs. That way if you're looking for a piece
 
 the values can be anything (bool, float, objects, integers). All the data types that you want to put in the library have to inherit from the parent data class.
 
-class AIDataElementBase
-{
-public:
-     virtual const AIString& GetDataType() cosnt = 0;//checks to see if the data type is the expected data type
+> class AIDataElementBase
 
-     virtual bool GetAsBool() const = 0;//sometimes you don't care what piece of data is there, you just want to know if something exists in this space
-};
+> {
+
+> public:
+
+>      virtual const AIString& GetDataType() cosnt = 0;//checks to see if the data type is the expected data type
+
+> 
+
+>      virtual bool GetAsBool() const = 0;//sometimes you don't care what piece of data is there, you just want to know if something exists in this space
+
+> };
+
+Inheriting from the base class is a template class which allows you to store different data types because it's a template.
+
+> template<class T>
+
+> class AIDataElementTemplate : public AIDataElementBase
+
+> {
+
+> public:
+
+>      virtual const T& GetDataValue() const = 0;
+
+> 
+
+>      virtual bool CanSet() const             { return false; }
+
+>      virtual void SetDataValue (const T& val)
+
+>      {
+
+>             AI_ASSERT_MSG(false, "This type of data value cannot be set.");
+
+>      }
+
+> };
+
+inheriting from the template is the simple data element for AI's. This is for data types like int, float, etc. that can translate directly into booleans for checking if they exist
+
+> template<class T>
+
+> class AIDataElementSimple : public AIDataElementTemplate<T>
+
+> {
+
+> public:
+
+>      virtual const T& GetDataValue() const { return m_Val; }
+
+> 
+
+>      virtual bool CanSet() const { return true; }
+
+>       virtual void SetDataValue(const T& val) { m_Val = val; }
+
+> 
+
+>      virtual bool GetAsBool() const { return (bool)m_Val; }
+
+> 
+
+> protected:
+
+>  T m_Val;
+
+> };
+
+Then you can inherit from this and turn it into something that contains an integer
+
+> class AIDataElement_Int : public AIDataElementSimple<int>
+
+> {
+
+> public:
+
+>      virtual const AIString& GetDataType() const
+
+>      {
+
+>           static const AIString typeName("int");
+
+>           return typeName;
+
+>      }
+
+> };
+
+you can inherit from the data element template and use it to create something like AIDataElement_TargetBase for a pointer to an object. You could then inherit from that into AIDataElement_TargetOwned and Unowned. These data elements would appear on blackboards for a single entity so they can keep track of things they own and things they don't own but are important
