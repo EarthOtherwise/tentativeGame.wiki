@@ -8,4 +8,10 @@ These whiskers can be toned down by making it just a circle around the avatar
 
 perhaps allow these to be changed in a setting
 
+If an obstical is detected by a whisker but the player is trying to swing the camera toward the obstacle, then interpolate the camera closer to the player earlier so that the camera isn't snapping forward once the obstacle is in the way
+
+If multiple things are trying to move the camera, give them a priority and satisfy the highest priority first, then see if you can satisfy anything else
+
+Since we don't need to zoom in for narrow columns, perhaps the wiskers can be used to calculate the angle of occlusion and how much occlusion is allowed should be a setting
+
 # First person camera
