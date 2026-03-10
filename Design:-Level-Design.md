@@ -50,4 +50,10 @@ These all assume that the player starts in a safe space and goes into a danger s
 
 ## Issues and how to fix them
 
-1. 
+1. Your non-linear level feels too linear: Either open up more space and paths or go hard on a linear design for that portion with good, specifically designed pacing.
+2. You're trying to make the player do things a certain way: Don't do that, you're making something nonlinear on purpose, let the player win their own way so long as it's fun or interesting
+3. The map is too uniform, you're doing the same stuff over and over: Try picking a unique layout and theme that lends itself to doing different things at different times
+4. The player feels like they can't change what's going on in the level because the systems are going haywire (everything is on fire, guards are running around like chickens): put the player in a position where they get to decide how the map changes in important ways. Make it so that systems don't snowball or spiral.
+5. Players feel it's random or empty: communicate what does what. NPC's run to alarms and trigger them to call in more enemies, they don't just spawn.
+6. not enough gameplay: give the player more tools. Tools to move the npc's around, companions to move around with, stealth sections, more places where they can kill dudes
+7. If what's missing is grand cinematic moments in gameplay, tight pacing, or well defined challenges, then this type of map design isn't the correct choice. Linear maps do those things much better than open maps
