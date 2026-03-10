@@ -1,6 +1,6 @@
 These are design ideas and rules that need to be remembered when making levels and should be communicated to the player during the [Architect Gamemode](https://github.com/EarthOtherwise/tentativeGame/wiki/Design:-The-Architect-Gamemode)
 
-### how architecture can be used in level design
+## how architecture can be used in level design
 Ideas from [Level Design Workshop: Architecture in Level Design on GDC](https://www.youtube.com/watch?v=XW7KvppTspc)
 
 Most human spaces will organize themselves like this: an open space in the middle, seating around the edge, and then a wall of some sort making the boundaries of the space. The wall does not have to be a full wall, it can be a short wall, or a rise up to an elevated path. The main thing is that most people don't want other people walking behind them.
@@ -12,3 +12,27 @@ Simple interlocking rectangles create a feeling of hominess and cleanliness whil
 Think about how much weight youwant to convey. are things chunky and connected solidly? are they airy, light, and thin? Warm? Cold? Do they evoke feelings of an element?
 
 Use things hanging from thin cords and flags to create a feeling of floating and airiness
+
+## Nonlinear levels
+
+[Designing Radically Non-Linear Single Player Levels on GDC](https://www.youtube.com/watch?v=CTBor4rhnQs)
+
+### Define
+
+Two ways to create nonlinear levels
+1. create differenet paths to the objective (CS: GO)
+* feels a bit more linear
+* more tight control of the player
+2. start with a big open space and then place various walls between the player and the objective (Hitman 2021)
+* encourages exploration
+* feels more non-linear
+
+### Basics
+
+1. Not too big. The map must be small enough for the player to explore all or most of it in a single run.
+2. Not too small. The map must be big enough that the player has at least a certain amount of playtime in it. We know 1 minute is too little, figure out the sweet spot (perhaps use the 'go to far then pull back method' mentioned in the Go To Far section of [Design Ideas](https://github.com/EarthOtherwise/tentativeGame/wiki/Ideas)
+
+
+
+### Issues and how to fix them
+
