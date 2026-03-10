@@ -47,6 +47,14 @@ do not violate the 180 degree rule when cutting a camera, this counts for going 
 
 when approaching a cliff, the camera should automatically start looking down the cliff. Or up the cliff if it's up.
 
+If a character is flying, jumping, etc. then it's important for the camera to be aimed in the general location of where they will land.
+
+if there are multiple things that have similar priority for being looked at all in close proximity to the character (such as if the character is surrounded by enemies and the character is bouncing back and forth between them fighting) instead of trying to focus on each enemy individually as they become a target, just pull back a bit so that the player can see the general location. maybe find a point between all the high priority things to look at and look there.
+
+If the player has just moved the camera, turn off or minimize how much the cameraAI can move the camera for a while afterwards
+
+After the camera AI has moved the camera in response to a stimulus, do not allow that same stimulus to move the camera again (for a bit, maybe, like, 2 mins or something)
+
 # First person camera
 
 Fixed point tilt (so you look down straight into your torso) or arm tilt (so the camera tilts on a little neck so they can look down the front of their shirt
