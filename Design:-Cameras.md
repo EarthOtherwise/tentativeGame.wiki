@@ -31,6 +31,20 @@ don't let things get in front of the camera
 
 Narrow columns don't need to have a zoom in, since they'll be out of the way almost immediatly
 
+The camera shouldn't be inside something solid
+
+To avoid clausterphobic feelings, you should pull the camera out when you're looking down on the character
+
+you should start bringing the camera in when you approach the ground, rather than waiting for the camera to hit the ground and then moving in
+
+instead of hitting the ground and then pushing in to the character in order to look up, why not hit the ground and then tilt the camera there in that spot to look up, framing the character at the bottom of the screen rather than in the center?
+
+if the character passes through a sandfall, or a waterfall, or a mirror into a mirror realm then the camera shouldn't just snap in there. you either need to fly the camera through as if it were the character, or snap to another angle. If you do a camera cut, there has to be a deadzone of time where the controls act as if you were still in the previous camera shot
+
+If a camera cuts then you should have a recognizable landmark in the shot you cut to, ideally something that was on camera and recognizable from the last shot
+
+do not violate the 180 degree rule when cutting a camera, this counts for going through stuff and also for transitioning from cutscene to gameplay. If the character is on the left, the character should still be on the left after you cut, not on the right
+
 # First person camera
 
 Fixed point tilt (so you look down straight into your torso) or arm tilt (so the camera tilts on a little neck so they can look down the front of their shirt
