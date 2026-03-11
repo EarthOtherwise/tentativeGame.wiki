@@ -161,3 +161,35 @@ Then you can inherit from this and turn it into something that contains an integ
 > };
 
 you can inherit from the data element template and use it to create something like AIDataElement_TargetBase for a pointer to an object. You could then inherit from that into AIDataElement_TargetOwned and Unowned. These data elements would appear on blackboards for a single entity so they can keep track of things they own and things they don't own but are important
+
+Got these next ones from [Godot - bad habits you should break](https://www.youtube.com/watch?v=eOwmNC1bvAs)
+
+Don't use GetParent or look for something in the scene path because they could be moved whenever. Instead, make the thing they're looking for an exposed variable that you can fill manually rather than looking for automatically and failing if it's not there.
+
+Don't have a function which will be run many times go out and get access to something else. Because then it has to find the thing each time many times. Instead, find it once, store a pointer, and then just use that pointer over and over.
+
+Get stuff working, don't bother optomizing until you know for sure something is actually going to be in the game. Just leave notes for yourself about what you want the program to do and how it's umoptomized right now. Try using some [statistical analysis](https://github.com/EarthOtherwise/tentativeGame/wiki/Programming:-Statistical-tests) to figure out if optomizing is even worth it.
+
+Have a series of changes that you want to make to any tutorial. That way you better understand tutorials.
+
+Game programming patterns are strong and useful, read about them, learn them, use them, find a good book [Here](https://gameprogrammingpatterns.com/contents.html)
+
+In Godot, use UID (Unique IDentifier) instead of the path to a scene. This means that no matter where you put the scene and no matter how you rename it, Godot will always look for it and find it.
+
+# using UID's instead of file paths
+
+Go to Project->Project Settings-> Global tab
+
+Create a singleton (maybe called constants, or paths)
+
+inside here, create:
+
+> const SCENE_PATHS: Dictionary = 
+
+> {
+
+>      "name I want to use for this path|: "The UID for the scene",
+
+> }
+
+as many of those as I need
