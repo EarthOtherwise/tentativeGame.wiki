@@ -40,4 +40,13 @@ Vices in Burning Wheel are Greed, Grief, and Anger. Any time these would align w
 
 Effectively, bringing this around to the true thing: You can take a stat. At both ends is bad shit, and you want to stay near the middle. You can spend the stat for massive power now in return for being weaker later. You can also make it more and more powerful but that restricts you until it stops you from playing all together.
 
-## 
+## Using a 'Jenga Tower' to resolve things
+
+1. Each time the character wants to do something, they have to do a little mini-game, like taking a block from the jenga tower.
+2. Each time they do this, it gets harder and harder
+3. Failing the minigame has massive consequences, not necessarily bad, but essentially that part of the game is over and it's time to do something radically different.
+4. The player always has the option (and sometimes the incentive) to just go 'fuck it' and fail the game on purpose in order to go hog wild. Maybe make it so that they get more powerups the earlier in the run they fail?
+
+## Just take two adventures and throw them together
+
+In the adventure module "The Waking of Willowby Hall" The party is in a haunted mansion. Then a second adventuring party runs in with a golden goose and a giant chasing them. Now they have to deal with the giant, the ghosts, and another adventuring party.
