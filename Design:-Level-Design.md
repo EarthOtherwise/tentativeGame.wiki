@@ -57,3 +57,56 @@ These all assume that the player starts in a safe space and goes into a danger s
 5. Players feel it's random or empty: communicate what does what. NPC's run to alarms and trigger them to call in more enemies, they don't just spawn.
 6. not enough gameplay: give the player more tools. Tools to move the npc's around, companions to move around with, stealth sections, more places where they can kill dudes
 7. If what's missing is grand cinematic moments in gameplay, tight pacing, or well defined challenges, then this type of map design isn't the correct choice. Linear maps do those things much better than open maps
+
+# cognative maps
+
+ideas taken from [Stop Getting List: Make Cognitive Maps, Not Levels on GDC](https://www.youtube.com/watch?v=Q1Tczf8vxCM)
+
+A cognitive map is basically just reference locations we keep in our mind (home is north-west of here) rather than just rote memorization of routes.
+
+People use 5 elements to mentally map their areas, we'll go over them
+1. paths
+2. landmarks
+3. districts
+4. edges
+5. nodes
+
+## paths
+
+* A linear space that directs movement
+* A dominant feature
+* Use clear paths (not just places the player can go, but actual paths from somewhere to somewhere else) in order to catch players that don't know what to do next and direct them towards something they want
+
+## landmarks
+
+* a local, memorable feature
+* Good at orienting players
+* If a player is somewhere new, but they can see an old landmark, it allows them to reason where they are relative to where they have been. This is extra good if the landmark has a clear front and back to help the player know exactly where they are.
+* giant creatures aren't landmarks because they don't offer a stable reference point. They're more like paths, in that they can lead the player to new areas.
+
+## districts
+
+* a region that's identifiable by characteristic or quality
+* think suburbs, docks, farmland, forests, market areas, etc.
+* districts have edges
+* there are often many paths through districts
+* there should be at least one landmark per district
+* there can also be landmarks at the edges of districts
+
+## edges
+
+* gates, walls, cliffs, borders, spots where forests meet plains
+* for characters that can fly and climb and do that a lot: overhangs, ceilings
+* Hard edges and doorways through the edges are important points in a mental map
+
+## nodes
+
+* a convergence of paths: intersections, transit hubs, places with lots of ways in and out
+
+## auditing your levels and looking for these things
+
+* you should be able to clearly identify paths, landmarks, edges, nodes, etc.
+* if at any point you say 'that MIGHT be' then it's not clear enough, clear it up unless ambiguity is the point
+* create these things with intentionality, and create the negative space where they don't exist with intentionality
+* draw a map using only these elements. Notice dead spaces
+* if, in your story, in your quest design, one of these important things isn't important, then you fucked up. Make a quest that uses it, or tweak a quest to do so
