@@ -47,3 +47,5 @@ If there's only one way to solve the puzzle and the player needs to figure it ou
 Players should never ask if that was the right action, solve things by accident, or attempt impossible actions more than once. If something is impossible, then it should obviously be impossible.
 
 Never make a jump that you can't make look like you might be able to make it. Make it clear that a jump is impossible, a time limit isn't even close, etc.
+
+If any one of your puzzles requires reflexes on the part of the player, then from then on the player will consider if all the future puzzles require reflexes. This takes brain space.
