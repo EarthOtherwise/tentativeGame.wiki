@@ -25,3 +25,6 @@ The null hypothesis is that the change did nothing to the statistic we're lookin
 The p value is the chances that the change did nothing. If it's lower than 0.05 then there's a very good chance that something changed. Then we look at the mean to see what that change was.
 
 So, we start with a question: If I do X, will people do Y? Take two groups. Control gets nothing, Experimental group I do X to. Then we look at the data we get over the next course of time.
+
+To do this we have a relative risk and two-sample z-test. relative risk says "People who do X are Y times more likely to do Z" and the two-sample z-test is a 'difference of proportions' aka "The observed change id X percent, having moved from Y percent to Y + X percent"
+
