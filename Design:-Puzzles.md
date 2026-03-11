@@ -24,4 +24,26 @@ Symetry is easier to parse
 
 Your first iteration should have a LOT of noise, because you're trying to prototype quickly. Make it quickly, then simplify, then add noise if you want it.
 
-## 
+## cut pointless levels (quests)
+
+For each level/quest, as yourself why it's there. If there's no answer or an unsatisfactory answer (like to extend playtime) then cut it.
+
+Purposes for Levels:
+1. Teach a new mechanic
+2. Reinforce skill with a mechanic that might have gotten rusty
+3. Has a unique identifiable moment
+4. palette cleanser, break up pacing, giving the player a break
+
+If a level would be a natural progression, but playing it just isn't fun... just cut it. You don't need to take every idea all the way to the finish line, sometimes it's enough to go 'hey, this is cool!' and leave it at that.
+
+Minimize the time between knowing the solution and being able to implement it. Knowing the solution but not being able to physically 
+
+## For single solution puzzles, keep puzzles and action seperate
+
+If there's only one way to solve the puzzle and the player needs to figure it out, it feels like shit to figure it out and do action stuff at the same time. Either have the action happen before or after the puzzle, no during.
+
+## make the solution unambiguous
+
+Players should never ask if that was the right action, solve things by accident, or attempt impossible actions more than once. If something is impossible, then it should obviously be impossible.
+
+Never make a jump that you can't make look like you might be able to make it. Make it clear that a jump is impossible, a time limit isn't even close, etc.
