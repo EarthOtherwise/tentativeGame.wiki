@@ -8,6 +8,8 @@
 
 [Turn Based Tactics](https://github.com/EarthOtherwise/tentativeGame/wiki/Programming:-Turn-Based-Tactics)
 
+[Using Statistics to Answer Questions You Have About What You Should Do](https://github.com/EarthOtherwise/tentativeGame/wiki/Programming:-Statistical-tests)
+
 PROGRAMMING IDEAS
 
 use: push_error("Error message '%s' here." % [stringHere]) [push_warning also exists]
