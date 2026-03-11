@@ -27,3 +27,17 @@ From Burning Wheel and Mouseguard
 Beliefs are things a character believes wholeheartedly. Beliefs are things that WILL get them in trouble, make a bad situation worse, or force the character into playing a certain way or siding with a certain faction.
 
 Going out of your way to satisfy a belief should be rewarded, and going against a belief should be punished.
+
+Instincts are things you always do. If X then Y sort of situation, but they can be interpreted, and they can also get you in trouble, but they're also helpful, like always getting the first shot off in a duel. When a bad happens, players are rewarded.
+
+Changes in beliefs and instincts over time can be a very good way to demonstrate character arcs.
+
+## vices and nature
+
+From Burning Wheel and Mouseguard
+
+Vices in Burning Wheel are Greed, Grief, and Anger. Any time these would align with what you're doing, you're allowed to use them for a massive powerup, but the more you use them, the more powerful they get, and the more restricted you become. If you're greedy you can no longer divvy things up fairly, you must always have more.
+
+Effectively, bringing this around to the true thing: You can take a stat. At both ends is bad shit, and you want to stay near the middle. You can spend the stat for massive power now in return for being weaker later. You can also make it more and more powerful but that restricts you until it stops you from playing all together.
+
+## 
