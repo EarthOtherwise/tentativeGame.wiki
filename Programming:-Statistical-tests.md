@@ -18,4 +18,10 @@ If the confidence interval goes across 0 then it's useless for our purposes.
 
 Say we want to make a change, so we take some data before the change and we take some data after the change and we want to know if there's a statistical improvement in one of the metrics we measured
 
-we use either a paired test or a two-sampe/unpaired test. Paired is for if we push a change forward for everyone and we compare the data from the same people. Unpaired is if we push the change for some people and not others and we compare those two groups
+we use either a paired test or a two-sample/unpaired test. Paired is for if we push a change forward for everyone and we compare the data from the same people. Unpaired is if we push the change for some people and not others and we compare those two groups
+
+The null hypothesis is that the change did nothing to the statistic we're looking at.
+
+The p value is the chances that the change did nothing. If it's lower than 0.05 then there's a very good chance that something changed. Then we look at the mean to see what that change was.
+
+So, we start with a question: If I do X, will people do Y? Take two groups. Control gets nothing, Experimental group I do X to. Then we look at the data we get over the next course of time.
