@@ -12,6 +12,8 @@
 
 [World Generation](https://github.com/EarthOtherwise/tentativeGame/wiki/Design:-World-Generation)
 
+[Solving Problems](https://github.com/EarthOtherwise/tentativeGame/wiki/Design:-Solving-Problems)
+
 # PROJECT SETTINGS
 
 create and use a custom icon for the game's .exe file: Project settings->application->config-?default Icon
