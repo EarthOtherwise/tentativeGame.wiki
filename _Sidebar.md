@@ -20,6 +20,8 @@
 
 [World Generation](https://github.com/EarthOtherwise/tentativeGame/wiki/Design:-World-Generation)
 
+[Solving Problems](https://github.com/EarthOtherwise/tentativeGame/wiki/Design:-Solving-Problems)
+
 </details>
 
 ***
