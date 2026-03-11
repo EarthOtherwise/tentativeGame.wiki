@@ -1,4 +1,6 @@
-# Rick and Morty (Season 1) style humor
+# Rick and Morty (Season 1) style humour
+
+The main point is that it's about emotion and character. The character's don't necessarily have an arc, but the story is ABOUT their emotions.
 
 ## 1: Grounded premise
 
