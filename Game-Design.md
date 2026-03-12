@@ -14,6 +14,8 @@
 
 [Solving Problems](https://github.com/EarthOtherwise/tentativeGame/wiki/Design:-Solving-Problems)
 
+[Creating Puzzles](https://github.com/EarthOtherwise/tentativeGame/wiki/Design:-Puzzles)
+
 # PROJECT SETTINGS
 
 create and use a custom icon for the game's .exe file: Project settings->application->config-?default Icon
