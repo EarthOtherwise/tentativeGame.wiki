@@ -22,6 +22,8 @@
 
 [Solving Problems](https://github.com/EarthOtherwise/tentativeGame/wiki/Design:-Solving-Problems)
 
+[Adding More Strategy]()
+
 </details>
 
 ***
