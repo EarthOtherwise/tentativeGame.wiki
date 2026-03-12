@@ -49,3 +49,38 @@ Players should never ask if that was the right action, solve things by accident,
 Never make a jump that you can't make look like you might be able to make it. Make it clear that a jump is impossible, a time limit isn't even close, etc.
 
 If any one of your puzzles requires reflexes on the part of the player, then from then on the player will consider if all the future puzzles require reflexes. This takes brain space.
+
+## start with mechanics, those will show you the puzzles
+
+1. create very different mechanics
+2. that can interact with each other
+3. and that excite you to play with
+
+just experiment and have fun
+
+The mixture of very different mechanics are more fun and interesting than two similar mechanics
+
+A few mechanics create exponential puzzles just like polycules create exponential relationships
+
+Finish milking one cow before you move to the next (finish exploring a mechanic and its interactions with the mechanics you already have before you create a new mechanic)
+
+## solution sentences
+
+best puzzles revolve around a single moment
+
+example: Get entity X to do Y and you've won
+
+The player realizing that's what they need to do is their eureka moment. Also remember when building the puzzle that it's hard to do this accidentally
+
+You can take the same sentence and substitute other entities in any spot where you specify an entity, thus creating lots of different puzzles, though they can't be right next to each other
+
+When you're making a puzzle and you see something almost happen, figure out what you need to do to make it actually happen.
+
+Do a systematic approach. Create a table with all your mechanics along the top and all your mechanics along the left side. Look at intersections and ask yourself if it would be interesting to see those two mechanics interacting
+
+### Examples
+
+Bring enemies from other levels with you
+
+you have to power up the enemy
+
