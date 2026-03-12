@@ -6,9 +6,9 @@ Holistic design is designing the entire thing, not just as pieces. Each piece co
 
 for the purpose of this, games are broken into gameplay(mechanics), presentation(audio visual design), and story(the narrative told to you by the presentation, mechanics, characters, and the player's actions)
 
-The connections between the three pilars are important for these ideas. Between Gameplay and Presentation we have Affordances and Intentionality. Between Presentation and Story we have World Building. Between Gameplay and Story we have Interactive Narrative.
+The connections between the three pillars are important for these ideas. Between Gameplay and Presentation we have Affordances and Intentionality. Between Presentation and Story we have World Building. Between Gameplay and Story we have Interactive Narrative.
 
-# Affordances and Inteltionality
+# Affordances and Intetionality
 
 affordances are how obvious it is what you're supposed to do based on what you're looking at. A push and a pull door should look different and it should actually be as difficult as we can make it to do it wrong.
 
@@ -28,3 +28,26 @@ So, you need to have a clear design language that consistently tells players wha
 
 You player should have high level and long term goals. This way their goal isn't just to get to the end of the level, because presumably whatever choice is in front of them will accomplish that regardless of what they choose. 
 
+Linearity often feels bad because there's not enough room for the player to act with intentionallity. The key here is to align what the player wants to do with what the player has to do to move forward and to let the player choose (within their options) how to do it. Make most weapons viable for most situations, allow running away if possible. Start enemies facing away from the player or in a relaxed state so the player can take in the situation.
+
+# world building
+
+goals are to create a world that is unique, cohesive, and meaningful
+
+## unique
+
+Make it specific. A specific people did a specific thing using specific technology made of specific materials for specific reasons
+
+## cohesive
+
+Keep the specific things you created in the unique sections the same across areas and scenes. If a faction uses a material, it's used everywhere. If a faction wants to achieve a goal, make it so each sub-faction is aware of that and is either intentionally acting towards that goal or away from it.
+
+Every single location, NPC, line of dialoge, objective, side quest, loot pickup is all a chance to do some worldbuilding
+
+## meaningful
+
+By showing things that are very different from what's elsewhere in the game, you give the game more meaning.
+
+So, in a bleak game you might show some children playing to demonstrate that these lighthearted things are still happening.
+
+And in a very lighthearted game you might have a graveyard to demonstrate that even in a fun, lighthearted game, people do still die.
