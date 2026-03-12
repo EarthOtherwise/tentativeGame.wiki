@@ -15,3 +15,10 @@ If you wanted this to occur in a game, then the characters would have to have th
 He presents the idea that if a game generates the whole story top to bottom, you have to have disproportionate pushback in order for that story to be interesting. I think he's just thinking of escalation, but he does touch on the fact that players want to be rewarded for doing well, and rewarding that with harder challenges can suck, but making the game easier also sucks. Perhaps this might mean we have to put the players in the antagonists seat more often, allowing them to be the rising threat.
 
 In a game that tests skill, failure is a game over. In a game that creates story, a failure is losing something that the player has narrative attachment to. But that's still looking at things as failure and success.
+
+In order to do the trope where the protagonist's home get burned down and they go off to seek revenge we should facilitate that sort of thing. Add a revenge goal, maybe.
+
+When it comes to the art, it must communicate clearly but it should also allow for the maximum amount of imagination-food. Let the player imagine exactly what might be happening.
+
+There's a youtube video about how in old PS1 games the high fidelity graphics in the cutscenes (also in anime when they do sakuga) is a way to let the player/viewer know that 'this is how it would be all the time with infinite time and budget' allowing for the player/viewer to look at much less high fidelity stuff and let their brain imagine it in its best form.
+
