@@ -51,3 +51,14 @@ By showing things that are very different from what's elsewhere in the game, you
 So, in a bleak game you might show some children playing to demonstrate that these lighthearted things are still happening.
 
 And in a very lighthearted game you might have a graveyard to demonstrate that even in a fun, lighthearted game, people do still die.
+
+# interactive narrative
+
+'show, don't tell' doesn't work for games, it should be 'do, don't show'
+
+Give the player the ability to intentionally make choices with narrative goals in mind.
+
+If a scene is happening in the world, allow the player to interrupt it.
+
+Try to leave the player in control during any scene you want to have the character crapping their pants in fear.
+
