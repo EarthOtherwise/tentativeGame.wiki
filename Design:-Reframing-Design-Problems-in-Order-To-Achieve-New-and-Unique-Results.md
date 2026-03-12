@@ -12,3 +12,6 @@ For example: Romeo and Juliette. The entire point of their tragedy (in my mind) 
 
 If you wanted this to occur in a game, then the characters would have to have the narcissism trait, as well as some sort of teenage rebellion. This way they, as characters, can start problems while it being in character. Maybe you have a pawn with this trait and they meet with a pawn with that trait from a nearby settlement and fall in "love". Then it starts a war and it feels like you're at fault for allowing this.
 
+He presents the idea that if a game generates the whole story top to bottom, you have to have disproportionate pushback in order for that story to be interesting. I think he's just thinking of escalation, but he does touch on the fact that players want to be rewarded for doing well, and rewarding that with harder challenges can suck, but making the game easier also sucks. Perhaps this might mean we have to put the players in the antagonists seat more often, allowing them to be the rising threat.
+
+In a game that tests skill, failure is a game over. In a game that creates story, a failure is losing something that the player has narrative attachment to. But that's still looking at things as failure and success.
