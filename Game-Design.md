@@ -702,3 +702,5 @@ architect mode
 - xcom - timers to push players forward; abilities which reward acting quickly with bonuses; abilities which reward being surrounded by enemies with bonuses; 
 
 - city skylines - way to take in water; generate power; create residential, industrial, commercial zones; create roads; sky roads?; underground roads?; public transport; poop removal; trash removal; the ability to drop meteors, do floods, earthquakes, maybe the crust cracking open, tornados, fun and funny natural disasters; the ability to make a poo lagoon or a poo mountain;
+
+#### if there are two main ways of playing your game (lethal and non-lethal) and you give the player a bunch of abilities, most of them (expecially the coolest ones) had better be useful for both playstyles
