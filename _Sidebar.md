@@ -24,6 +24,8 @@
 
 [Making A Game More Strategic](https://github.com/EarthOtherwise/tentativeGame/wiki/Design:-Making-A-Game-More-Strategic)
 
+[Holistic Level Design](https://github.com/EarthOtherwise/tentativeGame/wiki/Design:-Holistic-Level-Design)
+
 </details>
 
 ***
