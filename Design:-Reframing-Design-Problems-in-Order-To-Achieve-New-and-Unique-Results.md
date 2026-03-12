@@ -22,3 +22,9 @@ When it comes to the art, it must communicate clearly but it should also allow f
 
 There's a youtube video about how in old PS1 games the high fidelity graphics in the cutscenes (also in anime when they do sakuga) is a way to let the player/viewer know that 'this is how it would be all the time with infinite time and budget' allowing for the player/viewer to look at much less high fidelity stuff and let their brain imagine it in its best form.
 
+Perhaps, for creating story, you could have a log in a game that 'storifies' each of the events in the game. Perhaps telling the story of each person, the place itself, maybe even a story generator for each entity, including animals and vehicles.
+
+* characters need to be easily identifiable if a player is going to get into their story. Ideally they have a unique and memorable silouette. Maybe make them more unique the longer they're alive for? Or the more powerful they become?
+
+Intensity Hierarchy: Have things which are important stand out: for example, have plants not have an outline, but have creatures have an outline so they stand out against the trees.
+
