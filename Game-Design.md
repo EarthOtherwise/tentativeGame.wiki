@@ -18,6 +18,8 @@
 
 [Making A Game More Strategic](https://github.com/EarthOtherwise/tentativeGame/wiki/Design:-Making-A-Game-More-Strategic)
 
+[Holistic Level Design](https://github.com/EarthOtherwise/tentativeGame/wiki/Design:-Holistic-Level-Design)
+
 # PROJECT SETTINGS
 
 create and use a custom icon for the game's .exe file: Project settings->application->config-?default Icon
