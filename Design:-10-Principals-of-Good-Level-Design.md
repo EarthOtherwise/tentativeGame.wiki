@@ -10,6 +10,8 @@ A good level is
 
 * show, don't tell, obviously
 
+The player should always know what options of traversal are available to them just by looking at the level geometry, including what colours everything are. Think Mirror's edge and how good that is at directing you where to go.
+
 # Tells the player what to do but never shows them how to do it
 
 * figuring it out is half the fun
