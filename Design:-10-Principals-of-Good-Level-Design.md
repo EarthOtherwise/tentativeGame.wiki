@@ -48,19 +48,31 @@ Follow general narrative curves, but remember to add a little randomization in t
 
 # Empowers the Player
 
+Or makes them feel weak if it's a horror game. Don't make boring levels. It's better to make levels that are too much, too quirky, too weird than something that's too subdued.
 
+Put the player into situations where they feel the way you want them to feel, and then crank that up. You want them confused? Make them scream 'what the fuck' at their tv. You want them to be scared? Ratched that dread up to maximum levels and then kill a side character. You want them to feel cool? Give them the absolute coolest fucking thing you can, something that seems to break the game itself.
+
+Make the terrain to be visibly influenced by what the player does. Let them blow up buildings, carve chunks out of the terrain. Have their heroic deeds add new buildings to town.
 
 # Is Easy, Medium, and Hard
 
-
+Don't just make easy, medium, and hard an option, have high risk paths, low risk paths, and medium risk paths through your level, with consumate rewards. Maybe stick fun little trophies at the end of the hard path.
 
 # Is Efficient
 
+Every piece of the level should serve multiple purposes. It should tell a story while showing the player where to go. It should create or remove difficulty while providing fun.
 
+Modular content is efficient because it can be used over and over again.
+
+Use bi-directional gameplay: gameplay going in one direction in the level is completely different from gameplay on the way back
 
 # Creates Emotion
 
+If a window is above shoulder height it invokes a feeling of imprisonment, that something is above them
 
+If a window goes down below knee height it invokes a feeling of power.
+
+Make levels clausterphobic, confusing, big levels to make the player feel small. Smnall levels to make them feel big.
 
 # Is Driven By Mechanics
 
