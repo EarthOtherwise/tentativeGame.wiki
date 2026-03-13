@@ -14,17 +14,37 @@ Sometimes a confusing level can be fun, if the tension of not knowing where to g
 
 The player should always know what options of traversal are available to them just by looking at the level geometry, including what colours everything are. Think Mirror's edge and how good that is at directing you where to go.
 
+The Broken Circle is the name of a design philosophy where if you draw most of a circle then the player wants to fill it in naturally. Think the stone circles in Breath of The Wild. Give the player a gap they naturally want to fill in order to lure them to places you want to go.
+
+Enviromental Storytelling is a good way to create a broken circle. If you create a blood trail, obviously a player is going to follow it.
+
+Emergent narrative is allowing your players to choose how they complete objectives. Like giving players in hitman lots of different ways to kill their target.
+
 # Tells the player what to do but never shows them how to do it
 
 * figuring it out is half the fun
+
+Don't punish the player for improvising. Only punish the player for breaking rules that they should know and understand.
+
+It's good to have a few objectives going at the same time. It should be the case that completing one objective will either make the other objectives easier or change them in some way.
 
 # Constantly Teaches
 
 * learning new things tickles the brain
 
+And give the ability for players to use the knowledge they've found to 'break' your game, allowing them to bypass challenges, open new ways to go, and generally feel clever for learning.
+
+Think of legend of zelda where going to a dungeon you get a new piece of equipment and then the dungeon teaches you how to use that equipment.
+
+Learn -> play -> challenge -> surprise
+
+The player learns something (or gets something to learn like a new ability), the player plays with that new thing, the game challenges the player's mastery of the thing they just learned, finally the game will surprise the player by allowing or encouraging them to use that thing they just learned in a new, different, or fundamentally strange way.
+
 # Is Surprising
 
 * surprises tickle the brain
+
+Follow general narrative curves, but remember to add a little randomization in there. If each curve builds, climaxes, and falls at the same pace then that becomes routine. Have stuff that pops off like fireworks, and have stuff that builds anticipation like dread.
 
 # Empowers the Player
 
