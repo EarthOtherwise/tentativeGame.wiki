@@ -48,3 +48,6 @@ Bubble sort ideas (just look at two ideas right next to each other. The better i
 
 If an idea inspires another idea, record that. If a movie inspires an idea, record what movie, what was happening on screen, and a timestamp so that you can revisit that inspiration if you need to.
 
+If an idea wants to be in the game, it has to fight to the top of all other ideas, and that's hard. This means that the ideas at the top are champion ideas, and if you build a game of champion ideas then you make a good game (ideally). Hopefully you don't just make a game out of kinda-interesting things that are fairly easy to implement. 
+
+"Can we ship without it?" needs to be asked of each and every feature. Really strip shit back to the absolute basics
