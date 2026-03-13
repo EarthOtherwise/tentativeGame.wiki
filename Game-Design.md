@@ -20,6 +20,8 @@
 
 [Holistic Level Design](https://github.com/EarthOtherwise/tentativeGame/wiki/Design:-Holistic-Level-Design)
 
+[Re-framing Design Problems](https://github.com/EarthOtherwise/tentativeGame/wiki/Design:-Reframing-Design-Problems-in-Order-To-Achieve-New-and-Unique-Results)
+
 # PROJECT SETTINGS
 
 create and use a custom icon for the game's .exe file: Project settings->application->config-?default Icon
