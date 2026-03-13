@@ -2,9 +2,11 @@ Got these ideas from [Ten Principals for Good Level Design on GDC](https://www.y
 
 A good level is
 
-# Fun to Navigate
+# Evocative to Navigate
 
+If you're trying to make the player feel fun, tense, confused; then your level should make them feel that in and of itself.
 
+Sometimes a confusing level can be fun, if the tension of not knowing where to go.
 
 # Does not rely on words
 
