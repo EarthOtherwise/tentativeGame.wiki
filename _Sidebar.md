@@ -26,6 +26,8 @@
 
 [Holistic Level Design](https://github.com/EarthOtherwise/tentativeGame/wiki/Design:-Holistic-Level-Design)
 
+[Re-framing Design Problems](https://github.com/EarthOtherwise/tentativeGame/wiki/Design:-Reframing-Design-Problems-in-Order-To-Achieve-New-and-Unique-Results)
+
 </details>
 
 ***
