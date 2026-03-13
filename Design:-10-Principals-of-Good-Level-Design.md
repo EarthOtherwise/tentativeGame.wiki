@@ -74,5 +74,8 @@ If a window goes down below knee height it invokes a feeling of power.
 
 Make levels clausterphobic, confusing, big levels to make the player feel small. Smnall levels to make them feel big.
 
+Lie about triggers to evoke emotion. Say "REinforcements are coming in 5 minutes" when in fact reinforcements won't show up until you have 2 guys left and you're on your last legs.
+
 # Is Driven By Mechanics
 
+levels should show off mechanics, so maybe make mechanics that evoke the emotions you want and then use level to reinforce that.
