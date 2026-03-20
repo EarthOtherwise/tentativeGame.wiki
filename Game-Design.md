@@ -708,3 +708,9 @@ architect mode
 - city skylines - way to take in water; generate power; create residential, industrial, commercial zones; create roads; sky roads?; underground roads?; public transport; poop removal; trash removal; the ability to drop meteors, do floods, earthquakes, maybe the crust cracking open, tornados, fun and funny natural disasters; the ability to make a poo lagoon or a poo mountain;
 
 #### if there are two main ways of playing your game (lethal and non-lethal) and you give the player a bunch of abilities, most of them (expecially the coolest ones) had better be useful for both playstyles
+
+# Rebellion in games
+
+Idea from [Chairs as a form of protest in video games by The Examined Game with Steven Lake]
+
+people like to rebel against what they're expected to do, both explicitly and implicitely. It's good to give the players the ability to do this. To sit down and stop the action moving forward. To watch a concert that supposed to be distracting the bad guys instead of snooping around and solving the case.
