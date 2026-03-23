@@ -12,3 +12,32 @@ Targeting specific subsystems is always cool. Look at Horizon: zero dawn and for
 
 You could have no visual, just green blips on the radar. Then you launch a picture drone and get a snapshot. Then you have to try to identify ships based on the snapshot and match them to the radar data so that you can make more precise plans.
 
+from [Fractured Space]: Space weather, giant space animals, giant space plants and asteroids taken over by fungus
+
+Flying around superstructures so that you can't see the enemy
+
+Creating the 'gravity landscape' to create 'vertical' movement, sightlines, etc.
+
+use the 'gravity speed mountains' as walls blocking fire.
+
+Use space anomolies in order to break up the monotony of simple circles, ovals, and straight lines in system.
+
+Stealth ships can 'hide' behind the gravity anomolies, effectively using them as hills to block enemy sight. But in return for that stealth they have lower tonnage, so they have to choose between being fast, being armoured, having heavy guns, and being able to operate for a long time away from facilities.
+
+it's 'easy' to set up Satisfactory like facilities in a system using fun little drones. There are asteroid mining drone, smelting drones, constructor drones, multi-constructor drones, fabricator drones, drones that are like little cars for going from planets to moons. Train like drones for going from planet to planet, and then big cargo ships for going from system to system.
+
+Each system has unique problems. Maybe storms are common. Maybe occasionally mining drones will encounter swarms of bugs that attack so you have to have little bug fighting drones to fight them
+
+Maybe there's a space octopus that lives in the system that will occasionally attack the car drones.
+
+Maybe there's a space beehive that are protected, so you can't destroy them. At first you just have to build around them. Then later you can fee them and get space honey.
+
+You can design ship modules much like how you can make devices in that part of the game.
+
+You can also design ship rooms, ducts, etc.
+
+Into designing full ships.
+
+Or you can buy fully made ships off the market using a robust tagging system
+
+Or you can pick a frame and put different modules on it.
